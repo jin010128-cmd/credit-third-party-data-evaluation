@@ -1,0 +1,11 @@
+# 原始数据（不上传，Kaggle 比赛数据禁止再分发）
+data_hc/
+*.csv
+*.zip
+outputs_hc/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
